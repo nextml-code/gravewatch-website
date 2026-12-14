@@ -1,0 +1,159 @@
+@font-face {
+  font-family: "Rajdhani";
+  src: url("assets/fonts/Rajdhani-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("assets/fonts/Rajdhani-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --bg: #070a09;
+  --panel: #0f1513;
+  --line: #1f2a26;
+  --text: #d9ddd6;
+  --muted: #8b968f;
+  --flame: #f2a33a;
+  --flame-hot: #ffc766;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 12%, rgba(242, 163, 58, 0.10), transparent 70%),
+    radial-gradient(ellipse 80% 60% at 50% 30%, #0f1a17, var(--bg) 70%);
+  background-color: var(--bg);
+  color: var(--text);
+  font: 400 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+main {
+  width: min(640px, 100% - 2.5rem);
+  padding: 3rem 0 2rem;
+  text-align: center;
+}
+
+.icon {
+  width: 200px;
+  height: 200px;
+  border-radius: 24px;
+  box-shadow: 0 0 80px rgba(242, 163, 58, 0.12);
+}
+
+h1, h2, .button, summary {
+  font-family: "Rajdhani", system-ui, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+h1 {
+  font-size: clamp(3rem, 10vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 1.5rem 0 0.75rem;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 2rem 0 0.75rem;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tagline { font-size: 1.15rem; margin: 0 auto; max-width: 30em; }
+.facts { color: var(--muted); margin: 0.5rem 0 0; }
+
+.download { margin: 2.5rem 0 1rem; }
+
+.button {
+  display: inline-block;
+  padding: 0.8rem 2.4rem;
+  border-radius: 8px;
+  background: var(--flame);
+  color: #1a0f02;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 0 32px rgba(242, 163, 58, 0.35);
+  transition: background 0.15s, box-shadow 0.15s;
+}
+.button:hover, .button:focus-visible {
+  background: var(--flame-hot);
+  color: #1a0f02;
+  box-shadow: 0 0 48px rgba(242, 163, 58, 0.5);
+}
+.button:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+.note, .version { color: var(--muted); margin: 0.6rem 0 0; font-size: 0.95rem; }
+.version:empty, .note:empty { display: none; }
+
+.platforms ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+.platforms li {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.platforms a { font-weight: 600; }
+.platforms span { color: var(--muted); font-size: 0.85rem; }
+
+a { color: var(--flame); }
+a:hover { color: var(--flame-hot); }
+
+.install, .about { text-align: left; }
+
+details {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  margin-bottom: 0.6rem;
+}
+summary {
+  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+details ol { padding-left: 1.2rem; }
+details p, details ol { margin: 0.6rem 0 0.2rem; }
+
+code {
+  font: 0.9em ui-monospace, "SF Mono", Menlo, monospace;
+  background: #18211e;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+pre {
+  background: #18211e;
+  padding: 0.7rem 0.9rem;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+
+footer {
+  padding: 1rem 0 2.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

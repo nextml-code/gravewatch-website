@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gravewatch</title>
+  <meta name="description" content="Gravewatch is a first-person co-op zombie defence game. Light a candle on every grave and keep them burning.">
+  <meta property="og:title" content="Gravewatch">
+  <meta property="og:description" content="First-person co-op zombie defence. Light a candle on every grave and keep them burning.">
+  <meta property="og:image" content="assets/icon.png">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <main>
+    <img class="icon" src="assets/icon.png" alt="" width="256" height="256">
+    <h1>Gravewatch</h1>
+    <p class="tagline">Small graveyards lie deep in a forest. Light a candle on every grave and keep them burning.</p>
+    <p class="facts">First-person co-op zombie defence · 1–4 players</p>
+
+    <section class="download" aria-live="polite">
+      <a id="primary" class="button" href="https://github.com/nextml-code/gravewatch-releases/releases">Download</a>
+      <p id="primary-note" class="note"></p>
+      <p id="version" class="version"></p>
+    </section>
+
+    <section class="platforms" id="all-downloads">
+      <h2>All downloads</h2>
+      <ul>
+        <li>
+          <a data-asset="Gravewatch-macOS.zip" href="https://github.com/nextml-code/gravewatch-releases/releases">Mac</a>
+          <span>Apple silicon and Intel</span>
+        </li>
+        <li>
+          <a data-asset="Gravewatch-linux.tar.gz" href="https://github.com/nextml-code/gravewatch-releases/releases">Linux</a>
+          <span>x86_64</span>
+        </li>
+        <li>
+          <a data-asset="Gravewatch.pck" href="https://github.com/nextml-code/gravewatch-releases/releases">Game pack</a>
+          <span>For any system with Godot 4.6</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="install">
+      <h2>Install</h2>
+      <details id="install-mac">
+        <summary>Mac</summary>
+        <ol>
+          <li>Unpack <code>Gravewatch-macOS.zip</code> and drag <code>Gravewatch.app</code> into Applications.</li>
+          <li>The app is not notarized by Apple. Run this once in Terminal, then start it as usual:
+            <pre><code>xattr -dr com.apple.quarantine /Applications/Gravewatch.app</code></pre>
+          </li>
+        </ol>
+      </details>
+      <details id="install-linux">
+        <summary>Linux</summary>
+        <ol>
+          <li>Unpack <code>Gravewatch-linux.tar.gz</code>.</li>
+          <li>Run <code>Gravewatch/Gravewatch.x86_64</code>. It needs a graphics driver with Vulkan.</li>
+        </ol>
+      </details>
+      <details id="install-pck">
+        <summary>Game pack</summary>
+        <p>Install <a href="https://godotengine.org/download">Godot 4.6</a>, then run <code>godot --main-pack Gravewatch.pck</code>.</p>
+      </details>
+    </section>
+
+    <section class="about">
+      <h2>Playing together</h2>
+      <p>One player picks <b>Host co-op game</b> and shares the address shown; the others type it and press <b>Join</b>. Everyone needs the same version. Over the internet the host's router must let UDP port 24565 through; the game asks it to, and if the router refuses, forward the port by hand.</p>
+      <h2>Updates</h2>
+      <p>In the main menu, pick <b>Check for update</b>. Most updates are small and download inside the game. When a version needs the whole game again, the game says so.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/nextml-code/gravewatch-releases/releases">All releases</a>
+  </footer>
+</body>
+</html>
